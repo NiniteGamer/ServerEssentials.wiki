@@ -46,3 +46,13 @@ Server Essentials is licensed under the GNU General Public License
 
 You can find more info about the license in license.txt
 
+
+
+	[ERROR] addons/serveressentials/lua/autorun/serveressentials.lua:85: attempt to call method 'SteamID' (a nil value)
+  1. fn - addons/serveressentials/lua/autorun/serveressentials.lua:85
+   2. Call - addons/ulib/lua/ulib/shared/hook.lua:110
+    3. __fn - addons/ulib/lua/ulib/shared/commands.lua:944
+     4. unknown - addons/ulib/lua/ulib/shared/commands.lua:1296
+      5. unknown - lua/includes/modules/concommand.lua:54
+
+      Common Error Don't Worry the Code will still work just fine :D

@@ -1,7 +1,6 @@
 Welcome to the Server Essentials Addon for the TTT Gamemode
 
 ---- Server Essentials Developers ----
-
 Contact these people if you need any help with this addon
 
 NiniteGamer -- http://steamcommunity.com/id/NiniteGamer/
@@ -10,7 +9,9 @@ Exo (He helped me a lot in making this addon) -- http://steamcommunity.com/id/ex
 
 ---- Server Essentials Version History ----
 
-Pre-Release V 1.0.0 ~ 4/20/2016
+Pre-Release V 1.0.0 ~ 4/19/2016
+Release V 1.0.0 ~ 4/20/2016
+Pre-Release V 1.1.0 ~ 4/23/2016
 
 ---- Server Essentials Description ----
 
@@ -26,7 +27,7 @@ Mostly everything in Server Essentials is completely customizable.
 
 Server Essentials Requires ULX and ULib to be installed on your server.
 
-AutoWarn -- Requires Awarn2
+AutoCensor -- Requires Awarn2
 
 Anti Admin Chat Spam -- No special requirements
 
@@ -45,8 +46,3 @@ PsaySpy -- No special requirements
 Server Essentials is licensed under the GNU General Public License
 
 You can find more info about the license in license.txt
-
-
-
-	[ERROR] addons/serveressentials/lua/autorun/serveressentials.lua:85: attempt to call method 'SteamID' (a nil value)
-Common Error Don't Worry the Code will still work just fine :D
